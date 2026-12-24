@@ -1,0 +1,4 @@
+test_id,test_description,expected_result,observed_result,status,evidence
+T01,Normal valid input,Output = 1,Output = 1,PASS,python_validation_results.txt
+T02,Missing input,Input rejected,Input rejected,PASS,python_validation_results.txt
+T03,Invalid input value (2),Input rejected,Input rejected,PASS,python_validation_results.txt
